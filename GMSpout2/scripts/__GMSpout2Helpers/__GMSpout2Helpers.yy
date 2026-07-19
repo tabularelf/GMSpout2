@@ -6,7 +6,7 @@
   "name":"__GMSpout2Helpers",
   "parent":{
     "name":"GMSpout2",
-    "path":"GMSpout2.yyp",
+    "path":"folders/GMSpout2.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

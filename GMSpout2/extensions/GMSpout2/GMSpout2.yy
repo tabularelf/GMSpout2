@@ -62,7 +62,7 @@
   "packageId":"",
   "parent":{
     "name":"GMSpout2",
-    "path":"GMSpout2.yyp",
+    "path":"folders/GMSpout2.yy",
   },
   "productId":"",
   "resourceType":"GMExtension",
