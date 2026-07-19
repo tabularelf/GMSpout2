@@ -1,5 +1,6 @@
 # GMSpout2
 Spout2 support for GameMaker
+DLL from [Spout2](https://github.com/leadedge/Spout2/) (license included with repo/yymps)
 
 ## Instructions on use
 1. Download and import the package as per the releases tab.
