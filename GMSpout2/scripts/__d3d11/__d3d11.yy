@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__d3d11",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__d3d11",
+  "parent":{
+    "name":"GMSpout2",
+    "path":"GMSpout2.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

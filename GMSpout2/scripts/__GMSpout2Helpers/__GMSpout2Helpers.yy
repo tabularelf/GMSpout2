@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"__GMSpout2Helpers",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"__GMSpout2Helpers",
+  "parent":{
+    "name":"GMSpout2",
+    "path":"GMSpout2.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

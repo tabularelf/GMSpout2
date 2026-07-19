@@ -1,0 +1,1 @@
+GMSpout2Destroy();
